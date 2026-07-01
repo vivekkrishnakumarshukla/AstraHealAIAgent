@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "current": {
+    "id": 41,
+    "ts": "2026-07-01T09:18:14.477456+00:00",
+    "epoch_ms": 1782897494477,
+    "stage": "agentic_nodehub",
+    "status": "ok",
+    "progress": 100,
+    "feature": "",
+    "source_type": "",
+    "message": "Agentic node-hub plan created: 1 test(s) assigned across 1 worker(s). Execution target mode: central_only.",
+    "details": {
+      "workers": 1,
+      "tests": 1
+    }
+  },
+  "event_count": 41,
+  "by_stage": {
+    "distributed_execution": 13,
+    "host_runtime": 2,
+    "agentic_nodehub": 15,
+    "runner_agents": 4,
+    "ai_provider": 6,
+    "ai_heavy_lifting": 1
+  },
+  "by_status": {
+    "ok": 32,
+    "running": 4,
+    "warning": 5
+  },
+  "recent_errors": [],
+  "slow_or_waiting_events": [],
+  "self_learning_suggestions": [],
+  "log_file": "/mnt/data/heavy_lift_work/.qa-cache/runtime/runtime-events.jsonl",
+  "live_console_file": "/mnt/data/heavy_lift_work/generated-playwright/reports/runtime-live-console.html",
+  "grafana_url": "http://localhost:3001",
+  "prometheus_targets_url": "http://localhost:9090/targets",
+  "local_metrics_url": "http://127.0.0.1:8080/metrics"
+}
